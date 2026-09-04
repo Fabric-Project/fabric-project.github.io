@@ -3,6 +3,21 @@
     <channel>
         <title>Fabric Editor</title>
         <item>
+            <title>0.1</title>
+            <pubDate>Fri, 04 Sep 2026 16:05:58 -0400</pubDate>
+            <sparkle:version>15</sparkle:version>
+            <sparkle:shortVersionString>0.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.6</sparkle:minimumSystemVersion>
+            <enclosure url="https://fabric-project.github.io/fabric/sparkle/Fabric%20Editor%20Beta%201.zip" length="38629954" type="application/octet-stream" sparkle:edSignature="ArfVfqaOlc59445l2B74zV1+X9WrZpWDuD8hStF+nhVQg9vqw3i4PIRlpogzQEUjPx67E1CAslB7z5xrZfYDBw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://fabric-project.github.io/fabric/sparkle/Fabric%20Editor15-14.delta" sparkle:deltaFrom="14" length="19508098" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862896" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="WC9qt0UTODHDTYqjN/1XOkeNJZKdb2Tm7hVtMNm7ypIBdPyt86Reiig0AZdO/9Toh6myiqNRAcinG5wHKL9sBg=="/>
+                <enclosure url="https://fabric-project.github.io/fabric/sparkle/Fabric%20Editor15-12.delta" sparkle:deltaFrom="12" length="15656574" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862896" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="kPAgdcdEi/mjza82wzA18F478mS6lhNQRCvD0bbPPPTfbf7M0N/NEUx7oTUWdOb2IFHUGWD08i4yCxu0LAfRBA=="/>
+                <enclosure url="https://fabric-project.github.io/fabric/sparkle/Fabric%20Editor15-11.delta" sparkle:deltaFrom="11" length="23366454" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862896" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="vKWuzAEDL8/nxqcwFEYzvJdjNJXQwrKVMC0hxYK3GHxJrMPZov1GtuPn30LtCF+qcRR+kVJ1RsRNj0bjwprhCA=="/>
+                <enclosure url="https://fabric-project.github.io/fabric/sparkle/Fabric%20Editor15-10.delta" sparkle:deltaFrom="10" length="23556158" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862896" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="dikyUOmVhlgSs6Oq0/XuI1IjdF+6tcelIXHstB3cY/CgbH13yubwH7G2h2ta4vLovSd9nF4FRpm5/aCXYIkJBQ=="/>
+                <enclosure url="https://fabric-project.github.io/fabric/sparkle/Fabric%20Editor15-9.delta" sparkle:deltaFrom="9" length="23562586" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862896" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="LKfWUN9zFM6UX3ECBbPtSeCd93YNcQWZ9jHA3h7nexiY1rkuzCgL47/egsGg5nQohKW86hlDLUvvoz5fF9/nCQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.0.13</title>
             <pubDate>Wed, 01 Apr 2026 23:51:43 -0400</pubDate>
             <sparkle:version>14</sparkle:version>
@@ -11,10 +26,10 @@
             <enclosure url="https://fabric-project.github.io/fabric/sparkle/Fabric%20Editor%20Alpha%2013.zip" length="30074518" type="application/octet-stream" sparkle:edSignature="wIMJ42JZURrPR4TnR6UE7RZ/iKk0LX+NotJpbV8xUaL5lceQ1bAK0KyP6L3REwkhI+MMStiNx+mvTMDdeEuDCA=="/>
             <sparkle:deltas>
                 <enclosure url="https://fabric-project.github.io/fabric/sparkle/Fabric%20Editor14-12.delta" sparkle:deltaFrom="12" length="15686454" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862896" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="j3NAudJ7KbPaWwuknfeycD7ZFjE2sF5U2op70PKnkKQ5UBbMBkoq93QuT4UFVUl0Vt9tLEXSxOH3dFHpC29tAw=="/>
-                <enclosure url="https://fabric-project.github.io/fabric/sparkle/Fabric%20Editor14-11.delta" sparkle:deltaFrom="11" length="19195818" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862896" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Zg5Bmdhlu5WIyKKhB+GrizewWHSa/9nuMqxFO5zVYbqjs4EWHLN7gwTwakWf5p5HuH1mi4mB28mMuxSsJCaxAQ=="/>
                 <enclosure url="https://fabric-project.github.io/fabric/sparkle/Fabric%20Editor14-10.delta" sparkle:deltaFrom="10" length="19203546" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862896" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="k9EgbZgky6dizOiMINqd6wJeb7iR9QOBKA4Th2m1eXOnAEbu13xh2zWD46iuiP+yKJLekogI991UKMzeJx00Aw=="/>
                 <enclosure url="https://fabric-project.github.io/fabric/sparkle/Fabric%20Editor14-9.delta" sparkle:deltaFrom="9" length="19217838" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862896" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="xzoqXPyakujC7q38gPDbF2rQ7jp6vr59ci8XDkjz+eDl6OOe8LcHULnwmzkvHYPfawuEfSdQw8/AKN2lEnjIBA=="/>
                 <enclosure url="https://fabric-project.github.io/fabric/sparkle/Fabric%20Editor14-8.delta" sparkle:deltaFrom="8" length="19213954" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862896" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="QU8GFOGpRUPi3pSGOlNKiMvaB3rIcTjksVe7bDO65MVDcgFgNgKNOjD0Yu7MmFrhZkzA74SXhnPy1Yql8PwMDw=="/>
+                <enclosure url="https://fabric-project.github.io/fabric/sparkle/Fabric%20Editor14-11.delta" sparkle:deltaFrom="11" length="19195818" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862896" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Zg5Bmdhlu5WIyKKhB+GrizewWHSa/9nuMqxFO5zVYbqjs4EWHLN7gwTwakWf5p5HuH1mi4mB28mMuxSsJCaxAQ=="/>
             </sparkle:deltas>
         </item>
         <item>
@@ -30,21 +45,6 @@
                 <enclosure url="https://fabric-project.github.io/fabric/sparkle/Fabric%20Editor12-9.delta" sparkle:deltaFrom="9" length="13147902" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862896" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="wo5+oMkzBowdqa3Vr36F7YSxgvDzXC044naXhLcLREMO6OZdGnlNNa9cUIE0u4tEKOaEvP3bZFCcadsyLMiNAQ=="/>
                 <enclosure url="https://fabric-project.github.io/fabric/sparkle/Fabric%20Editor12-8.delta" sparkle:deltaFrom="8" length="13142270" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862896" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="83HQbKX6w/bW184enaxzn2TJ5R59Ck3e+H9KyFEoy2IpdbHNYkyMl2DE7gcKBvTPVZBweo60HBfaSzlvM3XbDQ=="/>
                 <enclosure url="https://fabric-project.github.io/fabric/sparkle/Fabric%20Editor12-7.delta" sparkle:deltaFrom="7" length="13348462" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862896" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Jf6Y4MDNEz9MaJ74i1vnBdUg7g6Rind0LwibEgseaviQvHSc8tixim8vgqUQb57Kun3kfCz9zuwWo8h0Fa6oBQ=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.0.10</title>
-            <pubDate>Sun, 18 Jan 2026 16:52:00 -0500</pubDate>
-            <sparkle:version>11</sparkle:version>
-            <sparkle:shortVersionString>0.0.10</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.6</sparkle:minimumSystemVersion>
-            <enclosure url="https://fabric-project.github.io/fabric/sparkle/Fabric%20Editor%20Alpha%2010.zip" length="21739516" type="application/octet-stream" sparkle:edSignature="8/mm0E1QwR6rWM8nhlKMusnX49vt+ePfIJI21FXo6+Cwfm4shOWoxb8Rufkpw9DNg71RJrOdna4sQxRBCOkaBw=="/>
-            <sparkle:deltas>
-                <enclosure url="https://fabric-project.github.io/fabric/sparkle/Fabric%20Editor11-10.delta" sparkle:deltaFrom="10" length="2648186" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862896" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="AYmvu7pbOWm9cV0U0URkdlA5lAKlGEGk1eEttEE79Pmcdnz14L2xWbeXsp/qpiP8Gh0hD73Hw0c/0WgnTqoCAA=="/>
-                <enclosure url="https://fabric-project.github.io/fabric/sparkle/Fabric%20Editor11-8.delta" sparkle:deltaFrom="8" length="3066706" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862896" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="+DJcQawEmJjlt4Q+aPNznJm6fEIifLCdDXFgxNaTc/t17IHc8ZZ4csqQ09WGJMbWUjFo6kUFlwHUhzyxZEyzDQ=="/>
-                <enclosure url="https://fabric-project.github.io/fabric/sparkle/Fabric%20Editor11-9.delta" sparkle:deltaFrom="9" length="3073086" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862896" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="o4Sd3Kan2r3Syek/e4nHw29EPug+7wzojGQEL2o60aD1p2fIe4Ftefx1OMu2OEecgLXsjPCvWS3DGTSC0NrrAg=="/>
-                <enclosure url="https://fabric-project.github.io/fabric/sparkle/Fabric%20Editor11-7.delta" sparkle:deltaFrom="7" length="3339522" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862896" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="SE0tAhU7/6yhC0oLSebyaaNJZYa0KttaOLg/ONgu+PL2cI7CjXp25Iv9OZPMlkv0E4LNHULlDQAioyWmdcHHCA=="/>
-                <enclosure url="https://fabric-project.github.io/fabric/sparkle/Fabric%20Editor11-6.delta" sparkle:deltaFrom="6" length="6072174" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="862896" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="SY3oXzguSlGyQUi9c86eiUciyOKQcpiSOn3u/NO+E0BXNyK3oaJCax03pLxLAhx7c87/ts/HyeS4Kq76n40kAg=="/>
             </sparkle:deltas>
         </item>
         <item>
